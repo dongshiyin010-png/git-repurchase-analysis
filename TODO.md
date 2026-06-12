@@ -5,20 +5,27 @@
 - [x] 初始化 Git 仓库
 - [x] 连接 GitHub 远程仓库
 - [x] 创建项目目录结构
-- [ ] 下载 `Online Retail.xlsx` 到 `data/raw/`
-- [ ] 创建 Python 虚拟环境并安装依赖
+- [x] 下载 `Online Retail.xlsx` 到 `data/raw/`
+- [x] 创建 notebook `notebooks/01-data-clean.ipynb`
 
 ## Phase 2: Data Cleaning
 
-- [ ] 读取原始 Excel 数据
-- [ ] 检查字段类型和缺失值
-- [ ] 识别并处理取消订单
-- [ ] 过滤 `Quantity <= 0` 和 `UnitPrice <= 0`
-- [ ] 构造 `Revenue = Quantity * UnitPrice`
-- [ ] 输出清洗后数据到 `data/processed/`
+- [x] 读取原始 Excel 数据
+- [x] 检查数据形状、字段类型和缺失值
+- [x] 复制原始数据为 `clean_df`
+- [x] 删除 `CustomerID` 缺失记录
+- [x] 删除取消订单
+- [x] 过滤 `Quantity <= 0`
+- [x] 过滤 `UnitPrice <= 0`
+- [x] 构造 `Revenue = Quantity * UnitPrice`
+- [x] 检查最终清洗后的数据形状
+- [x] 检查 `Revenue` 的描述统计
+- [x] 导出 `data/processed/retail_clean.csv`
+- [ ] 在 notebook 中补充清洗总结
 
 ## Phase 3: Business Analysis
 
+- [ ] 创建 `notebooks/02_eda_sales_analysis.ipynb`
 - [ ] 统计总销售额、订单数、客户数、客单价
 - [ ] 生成月度销售趋势
 - [ ] 分析国家维度销售表现
