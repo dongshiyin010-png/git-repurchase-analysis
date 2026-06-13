@@ -21,15 +21,15 @@
 - [x] 检查最终清洗后的数据形状
 - [x] 检查 `Revenue` 的描述统计
 - [x] 导出 `data/processed/retail_clean.csv`
-- [ ] 在 notebook 中补充清洗总结
+- [x] 在 notebook 中补充清洗总结
 
 ## Phase 3: Business Analysis
 
-- [ ] 创建 `notebooks/02_eda_sales_analysis.ipynb`
-- [ ] 统计总销售额、订单数、客户数、客单价
-- [ ] 生成月度销售趋势
-- [ ] 分析国家维度销售表现
-- [ ] 分析热销商品与高收入商品
+- [x] 创建 `notebooks/02_eda_sales_analysis.ipynb`
+- [x] 统计总销售额、订单数、客户数、客单价
+- [x] 生成月度销售趋势
+- [x] 分析国家维度销售表现
+- [x] 分析热销商品与高收入商品
 
 ## Phase 4: Customer Analysis
 
